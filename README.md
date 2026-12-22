@@ -1,4 +1,4 @@
-# PostgreSQL Random CRUD Generator
+# postgres-random-crud
 
 A continuously running PostgreSQL workload generator that connects to PostgreSQL databases concurrently, creates randomly named tables with dynamically generated columns and data types, and performs random INSERT, SELECT, UPDATE, and DELETE operations at configurable intervals between 100ms and 1000ms. Designed for database workload simulation, performance testing, replication testing, and CDC pipeline validation.
 
