@@ -1,0 +1,16 @@
+[project]
+name = "postgres-random-crud"
+version = "1.0.0"
+description = "Continuous random CRUD workload generator for PostgreSQL"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "psycopg2-binary>=2.9.13",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+postgres-random-crud = "main:main"
+
+[tool.uv]
+package = true
